@@ -1,0 +1,12 @@
+.ref/
+node_modules/
+dist/
+*.tgz
+coverage/
+.vitest/
+.nyc_output/
+test-results/
+*.tsbuildinfo
+.cache/
+*.log
+.DS_Store

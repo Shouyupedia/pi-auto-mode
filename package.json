@@ -1,0 +1,35 @@
+{
+  "name": "pi-auto-mode",
+  "version": "0.1.0",
+  "description": "An automatic tool approval guardrail for Pi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shouyupedia/pi-auto-mode.git"
+  },
+  "keywords": [
+    "pi-package"
+  ],
+  "type": "module",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "1.7.0",
+    "@earendil-works/pi-coding-agent": "1.7.0",
+    "@types/node": "22.20.7",
+    "typescript": "7.0.2",
+    "vitest": "^2.1.9"
+  }
+}
